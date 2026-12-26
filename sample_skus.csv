@@ -1,0 +1,6 @@
+sku,name,brand,category,price,wholesale_cost,inbound_shipping,prep_fee,packaging_cost,referral_pct,weight_lb,length_in,width_in,height_in,apparel,hazmat,wfs_fee_override,storage_per_unit_month,months_stored,return_rate_pct,return_recovery_pct,competing_sellers,brand_gated,brand_approval,invoice_confirmed,ip_check_done,monthly_velocity,budget
+SAMPLE-001,Silicone Kitchen Utensil Set,Placeholder Home,Home & Kitchen,29.99,9.50,0.80,0.35,0.25,,1.6,13,4,4,no,no,,,1,3,70,4,no,no,yes,yes,60,1200
+SAMPLE-002,Wireless Earbuds,Placeholder Audio,Consumer Electronics,34.99,18.00,0.45,0.30,0.20,,0.4,5,4,2,no,yes,,,1,12,40,14,yes,no,no,no,90,2500
+SAMPLE-003,Dog Chew Toy 3-Pack,Placeholder Pets,Pet Supplies,18.99,4.75,0.55,0.30,0.15,,0.9,9,6,3,no,no,,,1,4,50,7,no,no,yes,yes,120,900
+SAMPLE-004,Vitamin Organizer,Placeholder Health,"Beauty, Health & Personal Care",9.49,3.10,0.25,0.30,0.10,,0.3,7,4,2,no,no,,,2,2,50,3,no,no,yes,yes,40,300
+SAMPLE-005,Cordless Drill Bit Kit,Placeholder Tools,Tools & Home Improvement,44.99,21.00,1.40,0.40,0.35,,4.2,15,11,4,no,no,,,1,6,60,9,no,no,no,yes,0,1500
